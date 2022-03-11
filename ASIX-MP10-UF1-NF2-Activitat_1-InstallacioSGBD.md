@@ -1,14 +1,22 @@
-<h1>Part 1 - INSTAL·LACIÓ SGBD MySQL Percona Server</h1>
+# Part 1 - INSTAL·LACIÓ SGBD MySQL Percona Server
 
-<h3>Adrián Montalbán</h3>
+## Adrián Montalbán
 
-><p>dnf config-manager --set-disable rhel-8-for-x86_64-baseos-rpms</p>
->><img src="https://drive.google.com/file/d/19xFWyBBAZLH0izyKU9xGEuSkXKP37_gy/view?usp=sharing" alt="Pas 1" title="Pas 1" />
+_Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 
-><p>sudo yum install https://repo.percona.com/yum/percona-release-latest.noarch.rpm</p>
->>
+***
 
-><p>prem **y** quan ho demani</p>
->>
+
+1. Instalar el repositori de Percona
+
+>sudo yum install https://repo.percona.com/yum/percona-release-latest.noarch.rpm
+<img src="https://github.com/MNTAv1/BBDD/blob/main/2.png?raw=true" alt="Pas 2" title="Pas 2" />
+>prem **s** quan ho demani
+<img src="https://github.com/MNTAv1/BBDD/blob/main/3.png?raw=true" alt="Pas 3" title="Pas 3" />
+
+2. Habilitar el repositori
+>prem **s** quan ho demani
+<img src="https://github.com/MNTAv1/BBDD/blob/main/3.png?raw=true" alt="Pas 3" title="Pas 3" />
+
 
 
