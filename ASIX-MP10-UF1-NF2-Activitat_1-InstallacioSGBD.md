@@ -23,7 +23,7 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 >Executa la comanda: sudo yum install percona-server-server
 
 
-###Realitzar la securització del servidor
+### Realitzar la securització del servidor
 Una vegada instal·lat el servidor, farem servir mysql_secure_installation per millorar la seguretat de l'intal·lació.
 
 >Executem la comanda: mysql_secure_installation
