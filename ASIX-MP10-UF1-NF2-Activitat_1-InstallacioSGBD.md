@@ -10,14 +10,15 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 1. Instalar el repositori de Percona
 
 >sudo yum install https://repo.percona.com/yum/percona-release-latest.noarch.rpm
-<img src="https://github.com/MNTAv1/BBDD/blob/main/2.png?raw=true" alt="Pas 2" title="Pas 2" />
+<img src="https://github.com/MNTAv1/BBDD/blob/main/2.png?raw=true" alt="Pas 1" title="Pas 1" />
 
 >prem **s** quan ho demani
-<img src="https://github.com/MNTAv1/BBDD/blob/main/3.png?raw=true" alt="Pas 3" title="Pas 3" />
+<img src="https://github.com/MNTAv1/BBDD/blob/main/3.png?raw=true" alt="Pas 2" title="Pas 2" />
 
 2. Habilitar el repositori
 >prem **s** quan ho demani
 <img src="https://github.com/MNTAv1/BBDD/blob/main/3.png?raw=true" alt="Pas 3" title="Pas 3" />
 
+3. 
 
 
