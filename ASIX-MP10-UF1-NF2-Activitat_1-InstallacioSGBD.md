@@ -17,17 +17,19 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 
 2. Habilitar el repositori
 >Executa la comanda: sudo percona-release setup ps80
->>prem **s** quan ho demani
+>>Prem **s** quan ho demani
 <img src="https://github.com/MNTAv1/BBDD/blob/main/4.png?raw=true" alt="Pas 2" title="Pas 2" />
 
 3. Instalar els paquets
 >Executa la comanda: sudo yum install percona-server-server
+>>Prem **s** quan ho demani
 <img src="https://github.com/MNTAv1/BBDD/blob/main/5.png?raw=true" alt="Pas 3" title="Pas 3" />
->prem **s** quan ho demani
 <img src="https://github.com/MNTAv1/BBDD/blob/main/6.png?raw=true" alt="Pas 3" title="Pas 3" />
 
-4. Activar el servidor MySQL
->Executar la comanda: sudo service mysql start
+### Activar/Desactivar/Reiniciar el servidor MySQL
+>Per activar el servidor MySQL: sudo service mysql start
+>Per desactivar el servidor MySQL: sudo service mysql stop
+>Per reiniciar el servidor MySQL: sudo service mysql restart
 >>Per comprobar l'estat del servidor, executa la comanda: sudo service mysql status
 <img src="https://github.com/MNTAv1/BBDD/blob/main/7.png?raw=true" alt="Pas 4" title="Pas 4" />
 
@@ -36,6 +38,6 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 Una vegada instal·lat el servidor, farem servir mysql_secure_installation per millorar la seguretat de l'intal·lació.
 
 >Executem la comanda: mysql_secure_installation
->>Després se'ns mostrarà informació sobre els nivells de seguretat de les contrasenyes. Escollim un.\n
+>Després se'ns mostrarà informació sobre els nivells de seguretat de les contrasenyes. Escollim un.
 >>Hem d'introduir una nova contrasenya que compleixi amb els paràmetres. Si volem introduir la contrasenya "patata" no podrém, ja que el nivell de seguretat "0" ja demana una longitud de 8 caràcters.
 
