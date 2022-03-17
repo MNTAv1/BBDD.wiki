@@ -11,6 +11,7 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 
 >sudo yum install https://repo.percona.com/yum/percona-release-latest.noarch.rpm
 <img src="https://github.com/MNTAv1/BBDD/blob/main/2.png?raw=true" alt="Pas 2" title="Pas 2" />
+
 >prem **s** quan ho demani
 <img src="https://github.com/MNTAv1/BBDD/blob/main/3.png?raw=true" alt="Pas 3" title="Pas 3" />
 
