@@ -17,8 +17,11 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 
 2. Habilitar el repositori
 >prem **s** quan ho demani
-<img src="https://github.com/MNTAv1/BBDD/blob/main/3.png?raw=true" alt="Pas 3" title="Pas 3" />
+<img src="https://github.com/MNTAv1/BBDD/blob/main/4.png?raw=true" alt="Pas 3" title="Pas 3" />
 
-3. 
+3. Instalar els paquets
+>Executa la comanda: sudo yum install percona-server-server
+
+
 
 
