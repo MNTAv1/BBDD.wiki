@@ -16,16 +16,20 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 <img src="https://github.com/MNTAv1/BBDD/blob/main/3.png?raw=true" alt="Pas 1" title="Pas 1" />
 
 2. Habilitar el repositori
->prem **s** quan ho demani
+>Executa la comanda: sudo percona-release setup ps80
+>>prem **s** quan ho demani
 <img src="https://github.com/MNTAv1/BBDD/blob/main/4.png?raw=true" alt="Pas 2" title="Pas 2" />
 
 3. Instalar els paquets
 >Executa la comanda: sudo yum install percona-server-server
 <img src="https://github.com/MNTAv1/BBDD/blob/main/5.png?raw=true" alt="Pas 3" title="Pas 3" />
+>prem **s** quan ho demani
 <img src="https://github.com/MNTAv1/BBDD/blob/main/6.png?raw=true" alt="Pas 3" title="Pas 3" />
 
 4. Activar el servidor MySQL
-
+>Executar la comanda: sudo service mysql start
+>>Per comprobar l'estat del servidor, executa la comanda: sudo service mysql status
+<img src="https://github.com/MNTAv1/BBDD/blob/main/7.png?raw=true" alt="Pas 4" title="Pas 4" />
 
 
 ### Realitzar la securització del servidor
