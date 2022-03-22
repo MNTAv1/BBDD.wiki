@@ -58,5 +58,6 @@ Es troba a la següent ruta:
 ### Cambiar port MySQL
 Ens dirigim a l'arxiu /etc/my.cnf 
 >Hem de modificar la seguent entrada:
-port = 3306
->Podem escollir el port que volem. Exemple: port = 33306
+port = 3306  
+>Podem escollir el port que volem.  
+Exemple: port = 33306
