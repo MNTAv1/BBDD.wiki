@@ -42,8 +42,16 @@ Una vegada instal·lat el servidor, farem servir mysql_secure_installation per m
 >>Hem d'introduir una nova contrasenya que compleixi amb els paràmetres. Si volem introduir la contrasenya "patata" no podrém, ja que el nivell de seguretat "0" ja demana una longitud de 8 caràcters.
 
 ###Arrancar / Verificar Status / Apagar servei de la base de dades
-
 Per Arrancar / Verificar Status / Apagar hem de fer servir les seguents comandes:
 >Arrancar --> "sudo service mysql start"  
 >Verificar Status --> "sudo service mysql status"  
 >Apagar --> "sudo service mysql stop"
+
+###Trobar arxiu de configuració
+L'arxiu de configuració del SGBD Percona Server és el següent:
+>my.cnf
+
+Es troba a la següent ruta:
+>/etc/my.cnf
+
+
