@@ -44,6 +44,6 @@ Una vegada instal·lat el servidor, farem servir mysql_secure_installation per m
 ###Arrancar / Verificar Status / Apagar servei de la base de dades
 
 Per Arrancar / Verificar Status / Apagar hem de fer servir les seguents comandes:
->Arrancar --> "sudo service mysql start"
->Verificar Status --> "sudo service mysql status"
+>Arrancar --> "sudo service mysql start"  
+>Verificar Status --> "sudo service mysql status"  
 >Apagar --> "sudo service mysql stop"
