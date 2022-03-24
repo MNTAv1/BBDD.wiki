@@ -35,7 +35,10 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 
 
 ### Realitzar la securització del servidor
-Una vegada instal·lat el servidor, farem servir mysql_secure_installation per millorar la seguretat de l'intal·lació.
+Una vegada instal·lat el servidor, farem servir mysql_secure_installation per millorar la seguretat de l'instal·lació.  
+  
+>La contrasenya temporal de l'usuari root la trobarem a l'arxiu /var/log/mysqld.log:  
+<img src="https://github.com/MNTAv1/BBDD/blob/main/contrasenya root.png?raw=true" alt="Pas 5" title="Passwd root" />
 
 >Executem la comanda: mysql_secure_installation
 >Després se'ns mostrarà informació sobre els nivells de seguretat de les contrasenyes. Escollim un.
@@ -56,11 +59,13 @@ Es troba a la següent ruta:
 
 
 ### AutoLogin client MySQL
-1. Crear l'usuari
-<Crear l'usuari a la maquina local: useradd asix  
-
+1. Crear l'usuari  
+>Crear l'usuari a la maquina local: useradd asix  
+>><img src="https://github.com/MNTAv1/BBDD/blob/main/useradd asix.png?raw=true" alt="Pas 6" title="Useradd" />  
+  
 >Establir la seva contrasenya: passwd asix
->>S'ha d'introduir dues vegades la nova contrasenya per confirmar.
+>S'ha d'introduir dues vegades la nova contrasenya per confirmar.  
+>><img src="https://github.com/MNTAv1/BBDD/blob/main/passwd asix.png?raw=true" alt="Pas 7" title="Passwd_asix" />
 
 2. Crear l'usuari a Mysql
 >Iniciar el client de MySQL amb la comanda: mysql -u root -p  
@@ -73,7 +78,8 @@ Es troba a la següent ruta:
 >>SET GLOBAL validate_password.length = 6;  
   
 >Finalment creem l'usuari amb la sentencia MySQL:  
->>CREATE USER 'asix'@'localhost' IDENTIFIED BY 'patata';
+>>CREATE USER 'asix'@'localhost' IDENTIFIED BY 'patata';  
+<img src="https://github.com/MNTAv1/BBDD/blob/main/usuari mysql.png?raw=true" alt="Pas 8" title="User_mysql" />  
   
 3. Configurar l'AutoLogin  
 >Obrir l'arxiu de configuració /etc/my.cnf i afegim les següents linies:
@@ -84,7 +90,7 @@ Es troba a la següent ruta:
 >Obrir l'arxiu /etc/sudoers i afegim la següent linia sota el text "## Allow root to run any commands anywhere":
 >>asix    ALL=(ALL)    ALL  
   
-
+<img src="https://github.com/MNTAv1/BBDD/blob/main/autologin.png?raw=true" alt="Pas 9" title="Autologin" />
 
 ### Cambiar port MySQL
 >Ens dirigim a l'arxiu /etc/my.cnf 
