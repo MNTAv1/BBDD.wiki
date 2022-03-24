@@ -97,4 +97,12 @@ Es troba a la següent ruta:
 >>Hem de modificar la seguent entrada:
 >>port = 3306  
 >Podem escollir el port que volem.  
->>Exemple: port = 33306
+>>Exemple: port = 33306  
+  
+  
+  
+### Webgrafía
+https://www.sapalomera.cat/moodlecf/mod/resource/view.php?id=28715
+https://access.redhat.com/solutions/228883
+https://access.redhat.com/solutions/253273
+https://www.percona.com/doc/percona-server/8.0/installation/yum_repo.html
