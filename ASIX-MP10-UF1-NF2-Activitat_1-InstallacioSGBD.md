@@ -57,36 +57,38 @@ Es troba a la següent ruta:
 
 ### AutoLogin client MySQL
 1. Crear l'usuari
-Crear l'usuari a la maquina local: useradd asix  
+<Crear l'usuari a la maquina local: useradd asix  
 
-Establir la seva contrasenya: passwd asix
->S'ha d'introduir dues vegades la nova contrasenya per confirmar.
+>Establir la seva contrasenya: passwd asix
+>>S'ha d'introduir dues vegades la nova contrasenya per confirmar.
 
 2. Crear l'usuari a Mysql
-Iniciar el client de MySQL amb la comanda: mysql -u root -p  
->Introduim la contrasenya.  
+>Iniciar el client de MySQL amb la comanda: mysql -u root -p  
+>>Introduim la contrasenya.  
   
-Cambiar la politica de seguretat del password amb la sentencia MySQL:  
->SET GLOBAL validate_password.policy = LOW;  
+>Cambiar la politica de seguretat del password amb la sentencia MySQL:  
+>>SET GLOBAL validate_password.policy = LOW;  
   
-També modifiquem la longitud requerida amb la sentencia MySQL:  
->SET GLOBAL validate_password.length = 6;  
+>També modifiquem la longitud requerida amb la sentencia MySQL:  
+>>SET GLOBAL validate_password.length = 6;  
   
-Finalment creem l'usuari amb la sentencia MySQL:  
->CREATE USER 'asix'@'localhost' IDENTIFIED BY 'patata';
+>Finalment creem l'usuari amb la sentencia MySQL:  
+>>CREATE USER 'asix'@'localhost' IDENTIFIED BY 'patata';
   
 3. Configurar l'AutoLogin  
-Obrir l'arxiu de configuració /etc/my.cnf i afegim les següents linies:
->[client]
->user = asix
->password = patata  
+>Obrir l'arxiu de configuració /etc/my.cnf i afegim les següents linies:
+>>[client]
+>>user = asix
+>>password = patata  
   
-Obrir l'arxiu /etc/sudoers i afegim la següent linia sota el text "## Allow root to run any commands anywhere":
->asix    ALL=(ALL)    ALL
+>Obrir l'arxiu /etc/sudoers i afegim la següent linia sota el text "## Allow root to run any commands anywhere":
+>>asix    ALL=(ALL)    ALL  
+  
+
 
 ### Cambiar port MySQL
-Ens dirigim a l'arxiu /etc/my.cnf 
->Hem de modificar la seguent entrada:
-port = 3306  
+>Ens dirigim a l'arxiu /etc/my.cnf 
+>>Hem de modificar la seguent entrada:
+>>port = 3306  
 >Podem escollir el port que volem.  
-Exemple: port = 33306
+>>Exemple: port = 33306
