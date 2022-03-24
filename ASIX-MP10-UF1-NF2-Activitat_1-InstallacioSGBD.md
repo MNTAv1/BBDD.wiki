@@ -9,14 +9,14 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 
 1. Instalar el repositori de Percona
 
->sudo yum install https://repo.percona.com/yum/percona-release-latest.noarch.rpm
+>yum install https://repo.percona.com/yum/percona-release-latest.noarch.rpm
 <img src="https://github.com/MNTAv1/BBDD/blob/main/2.png?raw=true" alt="Pas 1" title="Pas 1" />
 
 >prem **s** quan ho demani
 <img src="https://github.com/MNTAv1/BBDD/blob/main/3.png?raw=true" alt="Pas 1" title="Pas 1" />
 
 2. Habilitar el repositori
->Executa la comanda: sudo percona-release setup ps80
+>Executa la comanda: percona-release setup ps80
 >>Prem **s** quan ho demani
 <img src="https://github.com/MNTAv1/BBDD/blob/main/4.png?raw=true" alt="Pas 2" title="Pas 2" />
 
@@ -27,10 +27,10 @@ _Partim d'una maquina amb CentOS 7 minimal ja instal·lat._
 <img src="https://github.com/MNTAv1/BBDD/blob/main/6.png?raw=true" alt="Pas 3" title="Pas 3" />
 
 ### Activar/Desactivar/Reiniciar el servidor MySQL
->Per activar el servidor MySQL: sudo service mysql start  
->Per desactivar el servidor MySQL: sudo service mysql stop  
->Per reiniciar el servidor MySQL: sudo service mysql restart  
->>Per comprobar l'estat del servidor, executa la comanda: sudo service mysql status
+>Per activar el servidor MySQL: service mysql start  
+>Per desactivar el servidor MySQL: service mysql stop  
+>Per reiniciar el servidor MySQL: service mysql restart  
+>>Per comprobar l'estat del servidor, executa la comanda: service mysql status
 <img src="https://github.com/MNTAv1/BBDD/blob/main/7.png?raw=true" alt="Pas 4" title="Pas 4" />
 
 
@@ -43,9 +43,9 @@ Una vegada instal·lat el servidor, farem servir mysql_secure_installation per m
 
 ### Arrancar / Verificar Status / Apagar servei de la base de dades
 Per Arrancar / Verificar Status / Apagar hem de fer servir les seguents comandes:
->Arrancar --> "sudo service mysql start"  
->Verificar Status --> "sudo service mysql status"  
->Apagar --> "sudo service mysql stop"
+>Arrancar --> "service mysql start"  
+>Verificar Status --> "service mysql status"  
+>Apagar --> "service mysql stop"
 
 ### Trobar arxiu de configuració
 L'arxiu de configuració del SGBD Percona Server és el següent:
@@ -54,6 +54,35 @@ L'arxiu de configuració del SGBD Percona Server és el següent:
 Es troba a la següent ruta:
 >/etc/my.cnf
 
+
+### AutoLogin client MySQL
+1. Crear l'usuari
+Crear l'usuari a la maquina local: useradd asix  
+
+Establir la seva contrasenya: passwd asix
+>S'ha d'introduir dues vegades la nova contrasenya per confirmar.
+
+2. Crear l'usuari a Mysql
+Iniciar el client de MySQL amb la comanda: mysql -u root -p  
+>Introduim la contrasenya.  
+  
+Cambiar la politica de seguretat del password amb la sentencia MySQL:  
+>SET GLOBAL validate_password.policy = LOW;  
+  
+També modifiquem la longitud requerida amb la sentencia MySQL:  
+>SET GLOBAL validate_password.length = 6;  
+  
+Finalment creem l'usuari amb la sentencia MySQL:  
+>CREATE USER 'asix'@'localhost' IDENTIFIED BY 'patata';
+  
+3. Configurar l'AutoLogin  
+Obrir l'arxiu de configuració /etc/my.cnf i afegim les següents linies:
+>[client]
+>user = asix
+>password = patata  
+  
+Obrir l'arxiu /etc/sudoers i afegim la següent linia sota el text "## Allow root to run any commands anywhere":
+>asix    ALL=(ALL)    ALL
 
 ### Cambiar port MySQL
 Ens dirigim a l'arxiu /etc/my.cnf 
